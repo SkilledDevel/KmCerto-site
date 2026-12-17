@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KmCerto: pare de pagar para dirigir</title>
+<meta name="claude:search" content="Site de lançamento do KmCerto, app Android que mostra um farol verde, amarelo ou vermelho em cima das ofertas de corrida da Uber e da 99. Página escura com verde neon, celular animado, comparação de lucro real, simulador de ganhos com controles deslizantes, recursos, planos, dúvidas e cadastro na lista de espera. Landing page de aplicativo para motoristas.">
 <meta name="description" content="O KmCerto mostra um farol em cima da oferta da Uber e da 99: verde, amarelo ou vermelho, conforme o seu lucro real por km. Fechamento do dia, metas e controle financeiro para motoristas de app.">
 <meta name="theme-color" content="#0D131C">
 <meta property="og:type" content="website">
@@ -465,5 +466,6 @@ $("formLista").addEventListener("submit", async (ev) => {
   } catch { aviso.textContent = "Não foi possível enviar agora. Tente de novo em instantes."; }
 });
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
