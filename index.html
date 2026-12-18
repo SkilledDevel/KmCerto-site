@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KmCerto: pare de pagar para dirigir</title>
-<meta name="claude:search" content="Site de lançamento do KmCerto, app Android que mostra um farol verde, amarelo ou vermelho em cima das ofertas de corrida da Uber e da 99. Página escura com verde do farol e fonte larga de títulos, celular animado, comparação de lucro real, simulador de ganhos com controles deslizantes, recursos, planos, dúvidas e cadastro na lista de espera. Landing page de aplicativo para motoristas.">
+<meta name="claude:search" content="Site de lançamento do KmCerto, app Android que mostra um farol verde, amarelo ou vermelho em cima das ofertas de corrida da Uber e da 99. Página quase preta com verde-limão do logo e fonte larga de títulos, celular animado, comparação de lucro real, simulador de ganhos com controles deslizantes, recursos, planos, dúvidas e cadastro na lista de espera. Landing page de aplicativo para motoristas.">
 <meta name="description" content="O KmCerto mostra um farol em cima da oferta da Uber e da 99: verde, amarelo ou vermelho, conforme o seu lucro real por km. Fechamento do dia, metas e controle financeiro para motoristas de app.">
-<meta name="theme-color" content="#0D131C">
+<meta name="theme-color" content="#04090B">
 <meta property="og:type" content="website">
 <meta property="og:title" content="KmCerto: pare de pagar para dirigir">
 <meta property="og:description" content="O farol que mostra se a corrida da Uber e da 99 vale a pena, com o lucro real de cada oferta.">
@@ -17,12 +17,12 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
 @font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/fontes/archivo.woff2) format("woff2")}
-:root{--tit:Archivo,"Arial Black",sans-serif;--fundo:#0D131C;--painel:#131A25;--linha:#1E2836;--linha2:#2C394B;--texto:#F1F5F9;--suave:#C9D3DF;--muted:#94A3B8;--verde:#1FEC75;--amarelo:#FFC21A;--vermelho:#FE2750;
-  --g-verde:linear-gradient(140deg,#0B3D24 0%,#0D131C 72%);--g-ambar:linear-gradient(140deg,#3A2E0A 0%,#0D131C 72%);--g-vermelho:linear-gradient(140deg,#3A1420 0%,#0D131C 72%);--g-azul:linear-gradient(140deg,#13304D 0%,#0D131C 75%)}
+:root{--tit:Archivo,"Arial Black",sans-serif;--fundo:#04090B;--painel:#08130F;--linha:#11241D;--linha2:#1D382C;--texto:#F2F6F3;--suave:#C3D2CA;--muted:#8AA096;--verde:#8CF02B;--amarelo:#FFC21A;--vermelho:#FE2750;
+  --g-verde:linear-gradient(140deg,#0A301D 0%,#04090B 72%);--g-ambar:linear-gradient(140deg,#022533 0%,#04090B 72%);--g-vermelho:linear-gradient(140deg,#3A1420 0%,#04090B 72%);--g-azul:linear-gradient(140deg,#022533 0%,#04090B 75%)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--fundo);color:var(--texto);font-family:Archivo,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-a{color:var(--verde);text-decoration:none}a:hover{color:#7BF5AC}
+a{color:var(--verde);text-decoration:none}a:hover{color:#B4FA70}
 h1,h2,h3{font-family:var(--tit);margin:0;font-stretch:118%}
 .num{font-stretch:112%;font-variant-numeric:tabular-nums}
 p{margin:0}
@@ -32,39 +32,39 @@ p{margin:0}
 .h2{font-weight:800;font-size:clamp(30px,4.2vw,54px);line-height:1.02;letter-spacing:-.5px;text-wrap:balance}
 .lead{font-size:18px;line-height:1.6;color:var(--suave)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:17px;border:0;cursor:pointer;font-family:Archivo,sans-serif;transition:transform .2s,box-shadow .2s}
-.btn-verde{background:var(--verde);color:var(--fundo)}.btn-verde:hover{color:var(--fundo);transform:translateY(-2px);box-shadow:0 10px 30px rgba(31,236,117,.35)}
-.btn-linha{border:1px solid var(--linha2);background:rgba(13,19,28,.5);color:var(--texto);font-weight:600}.btn-linha:hover{color:var(--texto);border-color:var(--muted)}
+.btn-verde{background:var(--verde);color:var(--fundo)}.btn-verde:hover{color:var(--fundo);transform:translateY(-2px);box-shadow:0 10px 30px rgba(140,240,43,.35)}
+.btn-linha{border:1px solid var(--linha2);background:rgba(4,9,11,.5);color:var(--texto);font-weight:600}.btn-linha:hover{color:var(--texto);border-color:var(--muted)}
 .card{border-radius:28px;padding:32px;border:1px solid var(--linha);transition:transform .25s,border-color .25s}
 .grade{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .flex{display:flex;flex-wrap:wrap;gap:20px}
 .num{font-family:var(--tit);font-weight:800;line-height:1.05}
 /* topo */
-header{position:sticky;top:0;z-index:10;background:rgba(13,19,28,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
+header{position:sticky;top:0;z-index:10;background:rgba(4,9,11,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
 nav{display:flex;align-items:center;gap:24px;padding:12px 0}
 .marca{display:flex;align-items:center;gap:8px;color:var(--texto);font-family:var(--tit);font-weight:700;font-size:22px;letter-spacing:-.5px}
-.marca:hover{color:var(--texto)}.marca b{color:var(--verde);font-weight:700}
-.links{display:flex;gap:28px;flex:1;justify-content:center;font-size:15px;font-weight:500}.links a{color:#B6C2D1}.links a:hover{color:var(--texto)}
+.marca:hover{color:var(--texto)}.marca span{font-style:oblique 10deg;font-weight:900;font-stretch:112%;letter-spacing:-.5px}.marca b{color:var(--verde);font-weight:700}
+.links{display:flex;gap:28px;flex:1;justify-content:center;font-size:15px;font-weight:500}.links a{color:#AFC0B7}.links a:hover{color:var(--texto)}
 nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 /* hero */
-.hero{background:radial-gradient(ellipse 70% 60% at 78% 40%,rgba(31,236,117,.18),rgba(13,19,28,0) 70%),linear-gradient(160deg,#0B3D24 0%,#0D131C 55%)}
+.hero{background:radial-gradient(ellipse 70% 60% at 78% 40%,rgba(140,240,43,.18),rgba(4,9,11,0) 70%),linear-gradient(160deg,#0A301D 0%,#04090B 55%)}
 .hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:72px;padding-bottom:96px}
-.selo-topo{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;border:1px solid #1F6B43;background:rgba(11,61,36,.6);border-radius:999px;padding:8px 14px;font-size:14px;color:#D1F7E2}
+.selo-topo{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;border:1px solid #2C6E2A;background:rgba(10,48,29,.6);border-radius:999px;padding:8px 14px;font-size:14px;color:#DDF7C8}
 .pulsa{width:8px;height:8px;border-radius:50%;background:var(--verde);animation:pulsa 1.6s ease-in-out infinite}@keyframes pulsa{50%{opacity:.35}}
 .h1{font-weight:900;font-size:clamp(46px,6.6vw,92px);line-height:.92;letter-spacing:-1px;font-stretch:125%;text-transform:none}
 .confia{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
-.cel{position:relative;width:320px;height:650px;max-width:100%;border-radius:46px;background:#05080D;padding:12px;box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 1px var(--linha2),0 0 80px var(--brilho,rgba(31,236,117,.22));transition:box-shadow .6s}
-.tela{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#172030}
+.cel{position:relative;width:320px;height:650px;max-width:100%;border-radius:46px;background:#020506;padding:12px;box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 1px var(--linha2),0 0 80px var(--brilho,rgba(140,240,43,.22));transition:box-shadow .6s}
+.tela{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#061A20}
 .tela svg{position:absolute;inset:0}
 .farol-mini{position:absolute;top:16px;left:12px;right:12px;background:var(--fundo);border:3px solid var(--cor);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:9px;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:opacity .35s,transform .35s,border-color .4s}
 .oferta{position:absolute;left:10px;right:10px;bottom:10px;background:var(--texto);color:var(--fundo);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:7px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .oculto .farol-mini{opacity:0;transform:translateY(-12px)}.oculto .oferta{transform:translateY(260px)}
 .aceitar{position:relative;overflow:hidden;margin-top:4px;background:var(--fundo);color:var(--texto);font-weight:700;text-align:center;padding:12px;border-radius:12px;font-size:14px}
-.aceitar i{position:absolute;inset:0;background:#243042;transform-origin:left;animation:conta 3.2s linear infinite}.aceitar span{position:relative}
+.aceitar i{position:absolute;inset:0;background:#163325;transform-origin:left;animation:conta 3.2s linear infinite}.aceitar span{position:relative}
 @keyframes conta{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 /* farol (quadros) */
-.luzes{display:flex;gap:4px;background:#05080D;border-radius:999px;padding:4px 6px}.luzes span{width:11px;height:11px;border-radius:50%;background:var(--linha2);transition:background .3s}
+.luzes{display:flex;gap:4px;background:#020506;border-radius:999px;padding:4px 6px}.luzes span{width:11px;height:11px;border-radius:50%;background:var(--linha2);transition:background .3s}
 .caixas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
-.cx{background:#1A2330;border:1px solid #1A2330;border-radius:10px;padding:7px 2px}.cx b{display:block;font-family:var(--tit);font-size:16px}.cx small{font-size:9px;color:#B6C2D1}
+.cx{background:#0E1E18;border:1px solid #0E1E18;border-radius:10px;padding:7px 2px}.cx b{display:block;font-family:var(--tit);font-size:16px}.cx small{font-size:9px;color:#AFC0B7}
 .cx.fora{border-color:currentColor}.cx.fora small{color:inherit}
 .farol-grande .luzes{gap:6px;padding:6px 9px}.farol-grande .luzes span{width:16px;height:16px}
 .farol-grande .caixas{gap:10px}.farol-grande .cx{border-width:2px;border-radius:14px;padding:12px 4px}.farol-grande .cx b{font-size:26px}.farol-grande .cx small{font-size:12px}
@@ -75,7 +75,7 @@ nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 /* conta */
 .linha-val{display:flex;justify-content:space-between;gap:12px;font-size:16px;color:var(--suave)}.linha-val>:last-child{white-space:nowrap;text-align:right}
 .tag{font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;color:var(--fundo)}
-.barra-h{height:12px;border-radius:99px;background:#222D3C;overflow:hidden}.barra-h i{display:block;height:100%;width:0;border-radius:99px;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.barra-h{height:12px;border-radius:99px;background:#14281F;overflow:hidden}.barra-h i{display:block;height:100%;width:0;border-radius:99px;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
 /* teste */
 .aba{font-family:Archivo,sans-serif;font-size:15px;font-weight:700;min-height:46px;padding:0 20px;border-radius:999px;cursor:pointer;border:1px solid var(--linha2);background:transparent;color:var(--texto);transition:background .25s,color .25s,border-color .25s}
 .farol-grande{width:100%;max-width:460px;background:var(--fundo);border:4px solid var(--cor);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 70px var(--brilho);transition:border-color .35s,box-shadow .35s}
@@ -92,18 +92,18 @@ input[type=range]{width:100%;accent-color:var(--verde);height:28px;cursor:pointe
 .lista-rec{grid-column:span 2;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-content:start}
 @media(max-width:900px){.grade-rec{grid-template-columns:minmax(0,1fr)}.lista-rec{grid-column:auto;grid-template-columns:minmax(0,1fr)}}
 .lista-rec li{padding:18px 0;border-bottom:1px solid var(--linha)}
-.lista-rec h3{font-size:19px;margin-bottom:4px}.lista-rec p{font-size:15px;line-height:1.55;color:#B6C2D1}
-.rec .num{font-size:30px}.rec h3{font-size:20px}.rec p{font-size:15px;line-height:1.6;color:#B6C2D1}
+.lista-rec h3{font-size:19px;margin-bottom:4px}.lista-rec p{font-size:15px;line-height:1.55;color:#AFC0B7}
+.rec .num{font-size:30px}.rec h3{font-size:20px}.rec p{font-size:15px;line-height:1.6;color:#AFC0B7}
 /* dúvidas */
 details{background:var(--fundo);border:1px solid var(--linha);border-radius:18px;padding:20px 24px}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:18px;font-weight:600}summary::-webkit-details-marker{display:none}
 summary span{color:var(--verde);font-size:24px;line-height:1;transition:transform .2s}details[open] summary span{transform:rotate(45deg)}
-details p{margin-top:12px;font-size:16px;line-height:1.6;color:#B6C2D1}
+details p{margin-top:12px;font-size:16px;line-height:1.6;color:#AFC0B7}
 /* formulário */
 .form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;width:100%;max-width:540px}
-.form input{flex:1 1 240px;min-width:0;min-height:56px;border-radius:999px;border:1px solid #1F6B43;background:var(--fundo);color:var(--texto);padding:0 22px;font-size:16px;font-family:Archivo,sans-serif}
+.form input{flex:1 1 240px;min-width:0;min-height:56px;border-radius:999px;border:1px solid #2C6E2A;background:var(--fundo);color:var(--texto);padding:0 22px;font-size:16px;font-family:Archivo,sans-serif}
 .so-leitor{position:absolute;left:-9999px}
-.aviso{min-height:24px;font-size:15px;color:#D1F7E2}
+.aviso{min-height:24px;font-size:15px;color:#DDF7C8}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:32px;padding-bottom:32px;font-size:14px;color:var(--muted)}
 @media (max-width:760px){.links{display:none}nav .btn{font-size:14px;padding:0 16px}nav{justify-content:space-between}.sec{padding:72px 0}.hero .wrap{padding-top:48px;gap:40px}.card{padding:24px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -132,12 +132,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <div class="cel" id="cel" role="img" aria-label="Animação: ofertas de corrida chegando e o farol do KmCerto mudando de cor em cada uma">
         <div class="tela" id="tela">
           <svg aria-hidden="true" width="296" height="626" viewBox="0 0 296 626">
-            <path d="M-10 120 L120 180 L300 140" stroke="#223044" stroke-width="10" fill="none"/>
-            <path d="M40 -10 L90 300 L60 630" stroke="#223044" stroke-width="8" fill="none"/>
-            <path d="M-10 380 L150 330 L310 420" stroke="#223044" stroke-width="12" fill="none"/>
-            <path d="M220 -10 L200 260 L250 630" stroke="#223044" stroke-width="7" fill="none"/>
-            <path id="rota" d="M70 250 C130 260 160 300 205 330 S240 380 230 410" stroke="#1FEC75" stroke-width="5" fill="none" stroke-linecap="round" style="transition:stroke .6s"/>
-            <circle cx="70" cy="250" r="8" fill="#F1F5F9"/><circle id="destino" cx="230" cy="410" r="8" fill="#1FEC75" style="transition:fill .6s"/>
+            <path d="M-10 120 L120 180 L300 140" stroke="#0E2A33" stroke-width="10" fill="none"/>
+            <path d="M40 -10 L90 300 L60 630" stroke="#0E2A33" stroke-width="8" fill="none"/>
+            <path d="M-10 380 L150 330 L310 420" stroke="#0E2A33" stroke-width="12" fill="none"/>
+            <path d="M220 -10 L200 260 L250 630" stroke="#0E2A33" stroke-width="7" fill="none"/>
+            <path id="rota" d="M70 250 C130 260 160 300 205 330 S240 380 230 410" stroke="#8CF02B" stroke-width="5" fill="none" stroke-linecap="round" style="transition:stroke .6s"/>
+            <circle cx="70" cy="250" r="8" fill="#F2F6F3"/><circle id="destino" cx="230" cy="410" r="8" fill="#8CF02B" style="transition:fill .6s"/>
           </svg>
           <div class="farol-mini" id="hFarol">
             <div style="display:flex;align-items:center;gap:9px"><span class="luzes" id="hLuzes"><span></span><span></span><span></span></span><span id="hTitulo" style="font-family:var(--tit);font-weight:700;font-size:16px"></span></div>
@@ -167,10 +167,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <div style="display:flex;flex-direction:column;gap:8px"><div class="linha-val"><span>24,7 km em 38 min</span><span>R$ 1,12/km</span></div><div class="linha-val"><span>Custo do carro (R$ 0,88/km)</span><span style="color:var(--vermelho)">− R$ 21,74</span></div></div>
       <div style="border-top:1px solid #5C2030;padding-top:16px"><div style="font-size:14px;color:#F7A8B8">Sobra no seu bolso</div><div class="num" style="font-size:60px;color:var(--vermelho)">R$ 5,95</div><div style="font-size:16px;color:var(--suave)"><span>R$ 9,39</span> por hora trabalhada</div></div>
     </div>
-    <div class="card" style="background:var(--g-verde);border-color:#1F6B43;display:flex;flex-direction:column;gap:18px">
+    <div class="card" style="background:var(--g-verde);border-color:#2C6E2A;display:flex;flex-direction:column;gap:18px">
       <div class="linha-val" style="align-items:center"><span style="font-family:var(--tit);font-weight:700;font-size:30px;color:var(--texto)">R$ 25,80</span><span class="tag" style="background:var(--verde)">Farol verde</span></div>
       <div style="display:flex;flex-direction:column;gap:8px"><div class="linha-val"><span>11,5 km em 24 min</span><span>R$ 2,24/km</span></div><div class="linha-val"><span>Custo do carro (R$ 0,88/km)</span><span style="color:var(--vermelho)">− R$ 10,12</span></div></div>
-      <div style="border-top:1px solid #1F6B43;padding-top:16px"><div style="font-size:14px;color:#9EF2C2">Sobra no seu bolso</div><div class="num" style="font-size:60px;color:var(--verde)">R$ 15,68</div><div style="font-size:16px;color:var(--suave)"><span>R$ 39,20</span> por hora trabalhada</div></div>
+      <div style="border-top:1px solid #2C6E2A;padding-top:16px"><div style="font-size:14px;color:#C6F79A">Sobra no seu bolso</div><div class="num" style="font-size:60px;color:var(--verde)">R$ 15,68</div><div style="font-size:16px;color:var(--suave)"><span>R$ 39,20</span> por hora trabalhada</div></div>
     </div>
   </div>
   <div class="flex" style="margin-top:20px;align-items:center;justify-content:space-between;gap:16px;background:var(--painel);border:1px solid var(--linha);border-radius:20px;padding:20px 28px">
@@ -179,14 +179,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   </div>
 </div></section>
 
-<section style="background:linear-gradient(160deg,#3A2E0A 0%,#0D131C 60%);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)" class="sec"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<section style="background:linear-gradient(160deg,#022533 0%,#04090B 60%);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)" class="sec"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
   <div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:18px">
     <h2 class="h2" style="font-size:clamp(32px,4.2vw,52px)">Cada km tira dinheiro do seu bolso. Mesmo quando você não vê.</h2>
     <p class="lead">Pneu, óleo, revisão, seguro, IPVA e a desvalorização do carro entram em todo km, inclusive no caminho até o passageiro. O app de corrida não mostra isso. O KmCerto mostra.</p>
     <p style="font-family:var(--tit);font-stretch:112%;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.3;margin-top:8px">Rodando só 50 km por dia em corridas que não pagam, saem <span style="color:var(--amarelo);white-space:nowrap">R$ 1.056</span> do seu bolso por mês.</p>
     <p style="font-size:14px;color:var(--muted)">Exemplo com custo de R$ 0,88 por km e 24 dias de trabalho.</p>
   </div>
-  <div style="flex:1 1 380px;min-width:0;background:rgba(13,19,28,.75);border:1px solid #4A3C12;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px">
+  <div style="flex:1 1 380px;min-width:0;background:rgba(4,9,11,.75);border:1px solid #0F3A44;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:18px">
     <span style="font-family:var(--tit);font-weight:700;font-size:20px">Para onde vai cada km (exemplo)</span>
     <div><div class="linha-val" style="font-size:15px;margin-bottom:8px"><span>Combustível</span><b style="color:var(--texto)">R$ 0,45</b></div><div class="barra-h"><i style="width:51%;background:var(--amarelo)"></i></div></div>
     <div><div class="linha-val" style="font-size:15px;margin-bottom:8px"><span>Pneu, óleo e manutenção</span><b style="color:var(--texto)">R$ 0,13</b></div><div class="barra-h"><i style="width:15%;background:#FF8A3D"></i></div></div>
@@ -196,7 +196,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 </div></section>
 
 <section id="teste" class="sec"><div class="wrap">
-  <div style="background:var(--g-verde);border:1px solid #1F6B43;border-radius:32px;padding:clamp(24px,4vw,56px);display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+  <div style="background:var(--g-verde);border:1px solid #2C6E2A;border-radius:32px;padding:clamp(24px,4vw,56px);display:flex;flex-wrap:wrap;gap:48px;align-items:center">
     <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px">
       <h2 class="h2" style="font-size:clamp(30px,3.8vw,46px)">Toque numa oferta e veja o que o farol mostraria.</h2>
       <p class="lead" style="font-size:17px">Neste exemplo, os mínimos são R$ 1,65 por km, R$ 58 por hora e corrida acima de R$ 8. O que ficar abaixo aparece na cor do farol, com o limite ao lado.</p>
@@ -206,7 +206,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <div class="farol-grande" id="fFarol" aria-live="polite">
         <div style="display:flex;align-items:center;gap:12px"><span class="luzes" id="fLuzes"><span></span><span></span><span></span></span><span id="fTitulo" style="font-family:var(--tit);font-weight:700;font-size:26px"></span></div>
         <div class="caixas" id="fCaixas"></div>
-        <div id="fRodape" style="font-size:15px;color:#B6C2D1;text-align:center"></div>
+        <div id="fRodape" style="font-size:15px;color:#AFC0B7;text-align:center"></div>
         <div id="fLucro" style="font-size:16px;font-weight:700;text-align:center"></div>
       </div>
     </div>
@@ -223,15 +223,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <div class="campo"><label for="sBoa"><span>Média aceitando só o que paga</span><b id="tBoa"></b></label><input id="sBoa" type="range" min="1" max="3.5" step="0.05" value="1.95"></div>
       <div class="campo"><label for="sCusto"><span>Custo real do seu carro (R$/km)</span><b id="tCusto"></b></label><input id="sCusto" type="range" min="0.4" max="1.6" step="0.02" value="0.88"></div>
     </form>
-    <div class="card" style="flex:1 1 420px;min-width:0;background:var(--g-verde);border-color:#1F6B43;display:flex;flex-direction:column;gap:20px" aria-live="polite">
+    <div class="card" style="flex:1 1 420px;min-width:0;background:var(--g-verde);border-color:#2C6E2A;display:flex;flex-direction:column;gap:20px" aria-live="polite">
       <div style="display:flex;flex-direction:column;gap:10px">
         <div class="linha-val" style="font-size:15px"><span>Lucro hoje</span><b style="color:var(--texto)"><span id="rAtual"></span>/mês</b></div>
         <div class="barra-h" style="height:14px"><i id="bAtual" style="background:var(--muted);transition:width .4s"></i></div>
         <div class="linha-val" style="font-size:15px;margin-top:6px"><span>Lucro escolhendo melhor</span><b style="color:var(--verde)"><span id="rFiltro"></span>/mês</b></div>
         <div class="barra-h" style="height:14px"><i id="bFiltro" style="background:var(--verde);transition:width .4s"></i></div>
       </div>
-      <div style="border-top:1px solid #1F6B43;padding-top:20px">
-        <div style="font-size:15px;color:#9EF2C2">A mais no seu bolso</div>
+      <div style="border-top:1px solid #2C6E2A;padding-top:20px">
+        <div style="font-size:15px;color:#C6F79A">A mais no seu bolso</div>
         <div class="num" style="font-size:clamp(44px,5vw,68px);color:var(--verde)"><span id="rDif"></span><span style="font-size:22px;color:var(--suave);font-weight:600"> /mês</span></div>
         <div style="font-size:18px;margin-top:6px"><span id="rAno"></span> em um ano</div>
       </div>
@@ -243,7 +243,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 <section id="recursos" class="sec"><div class="wrap">
   <h2 class="h2" style="max-width:860px;margin-bottom:40px">Saiba quanto você ganhou de verdade. Todo dia.</h2>
   <div class="grade-rec">
-    <div class="card" style="grid-column:1/-1;min-width:0;background:var(--g-verde);border-color:#1F6B43;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between">
+    <div class="card" style="grid-column:1/-1;min-width:0;background:var(--g-verde);border-color:#2C6E2A;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between">
       <div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:12px">
         <h3 style="font-size:28px">Fechamento do dia em 1 minuto</h3>
         <p style="font-size:16px;line-height:1.6;color:var(--suave)">As corridas aceitas entram sozinhas. Você informa o combustível ou a recarga e vê na hora o lucro líquido, o lucro por km e por hora, e para onde foi cada real.</p>
@@ -262,7 +262,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <div><i style="height:4%;background:var(--linha2);transition-delay:.48s"></i><span>Dom</span></div>
       </div>
     </div>
-    <div class="card meta-card" style="background:var(--g-verde);border-color:#1F6B43">
+    <div class="card meta-card" style="background:var(--g-verde);border-color:#2C6E2A">
       <h3 style="font-size:26px">Meta do dia</h3>
       <p style="font-size:16px;line-height:1.6;color:var(--suave)">Você define quanto quer tirar no dia. O app mostra quanto falta e em quanto tempo chega lá, no ritmo de hoje.</p>
       <div style="margin-top:auto"><div class="linha-val" style="font-size:15px;margin-bottom:8px"><span>R$ 186 de R$ 300</span><b style="color:var(--texto)">62%</b></div><div class="barra-h"><i style="width:62%;background:var(--verde)"></i></div><div style="font-size:14px;color:var(--muted);margin-top:8px">Faltam R$ 114, cerca de 2h50 no seu ritmo (exemplo)</div></div>
@@ -277,11 +277,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   </div>
 </div></section>
 
-<section class="sec" style="background:linear-gradient(180deg,#0D131C 0%,#0B2A1C 100%);border-top:1px solid var(--linha)"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px">
+<section class="sec" style="background:linear-gradient(180deg,#04090B 0%,#0A301D 100%);border-top:1px solid var(--linha)"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px">
   <div style="display:flex;flex-direction:column;gap:12px"><h2 style="font-weight:800;font-size:34px;line-height:1.08">Em 2 minutos está pronto para rodar.</h2></div>
-  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--verde)">1</span><h3 style="font-size:20px">Diga quanto vale o seu km</h3><p style="font-size:15px;line-height:1.6;color:#B6C2D1">R$/km, R$/hora, nota e busca máxima. Ou escolha um perfil pronto.</p></div>
-  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--amarelo)">2</span><h3 style="font-size:20px">Fique online como sempre</h3><p style="font-size:15px;line-height:1.6;color:#B6C2D1">Na Uber ou na 99. O KmCerto lê cada oferta sozinho.</p></div>
-  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--vermelho)">3</span><h3 style="font-size:20px">Olhe a cor e decida</h3><p style="font-size:15px;line-height:1.6;color:#B6C2D1">A decisão é sempre sua. Ele nunca aceita nem recusa por você.</p></div>
+  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--verde)">1</span><h3 style="font-size:20px">Diga quanto vale o seu km</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">R$/km, R$/hora, nota e busca máxima. Ou escolha um perfil pronto.</p></div>
+  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--amarelo)">2</span><h3 style="font-size:20px">Fique online como sempre</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">Na Uber ou na 99. O KmCerto lê cada oferta sozinho.</p></div>
+  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--vermelho)">3</span><h3 style="font-size:20px">Olhe a cor e decida</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">A decisão é sempre sua. Ele nunca aceita nem recusa por você.</p></div>
 </div></section>
 
 <section id="planos" class="sec"><div class="wrap">
@@ -290,9 +290,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   <div class="grade" style="gap:20px;max-width:900px;margin:0 auto">
     <div class="card" style="background:var(--painel);display:flex;flex-direction:column;gap:16px">
       <h3 style="font-size:22px">Grátis</h3><div class="num" style="font-size:48px">R$ 0</div>
-      <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;color:#B6C2D1"><span>✓ Farol com seus mínimos</span><span>✓ Fechamento do dia</span><span>✓ Histórico da semana</span></div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;color:#AFC0B7"><span>✓ Farol com seus mínimos</span><span>✓ Fechamento do dia</span><span>✓ Histórico da semana</span></div>
     </div>
-    <div class="card" style="background:var(--g-verde);border:2px solid var(--verde);display:flex;flex-direction:column;gap:16px;box-shadow:0 0 70px rgba(31,236,117,.18)">
+    <div class="card" style="background:var(--g-verde);border:2px solid var(--verde);display:flex;flex-direction:column;gap:16px;box-shadow:0 0 70px rgba(140,240,43,.18)">
       <div class="linha-val" style="align-items:center"><h3 style="font-size:22px;color:var(--texto)">Premium</h3><span class="tag" style="background:var(--verde)">7 dias grátis</span></div>
       <div class="num" style="font-size:30px">Preço de lançamento em breve</div>
       <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;color:var(--suave)"><span>✓ Tudo do Grátis</span><span>✓ Lucro real em cada oferta</span><span>✓ Leitura do card do mapa</span><span>✓ Uber e 99</span><span>✓ Perfis, meta e voltando pra casa</span><span>✓ Melhores horários e bairros</span><span>✓ Manutenção e planilhas</span></div>
@@ -310,10 +310,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 </div></section>
 
 <section id="lista" class="sec"><div class="wrap">
-  <div style="background:radial-gradient(ellipse 60% 80% at 50% 0%,rgba(31,236,117,.25),rgba(31,236,117,0) 70%),linear-gradient(160deg,#0B3D24 0%,#0D131C 80%);border:1px solid #1F6B43;border-radius:36px;padding:64px 24px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center">
-    <img src="assets/logo.png" alt="" width="104" height="104">
+  <div style="background:radial-gradient(ellipse 60% 80% at 50% 0%,rgba(140,240,43,.25),rgba(140,240,43,0) 70%),linear-gradient(160deg,#0A301D 0%,#04090B 80%);border:1px solid #2C6E2A;border-radius:36px;padding:64px 24px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center">
+    <img src="assets/logo-completo.png" alt="KmCerto" width="160" height="160" style="border-radius:28px">
     <h2 class="h2" style="font-size:clamp(34px,4.8vw,60px);max-width:780px">A próxima corrida ruim pode ser a última.</h2>
-    <p style="font-size:19px;color:#D1F7E2;max-width:560px">Entre na lista de lançamento e ganhe 7 dias de Premium grátis. Sem cartão.</p>
+    <p style="font-size:19px;color:#DDF7C8;max-width:560px">Entre na lista de lançamento e ganhe 7 dias de Premium grátis. Sem cartão.</p>
     <form class="form" id="formLista" novalidate>
       <label for="email" class="so-leitor">Seu e-mail</label>
       <input id="email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required>
@@ -341,11 +341,11 @@ const INSTAGRAM = "https://www.instagram.com/kmcerto";
 const semMovimento = matchMedia("(prefers-reduced-motion: reduce)");
 const brl = (v, c) => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
 const $ = (id) => document.getElementById(id);
-const V = "#1FEC75", A = "#FFC21A", R = "#FE2750";
+const V = "#8CF02B", A = "#FFC21A", R = "#FE2750";
 
 const FAROIS = [
-  { nome: "R$ 25,80", busca: "6 min (2,1 km)", viagem: "18 min (9,4 km)", titulo: "Vale a pena", cor: V, brilho: "rgba(31,236,117,.22)", luz: 0,
-    caixas: [["R$ 2,24", "por km", V, "#0B3D24"], ["R$ 65", "por hora"], ["★ 4,96", "passageiro"]],
+  { nome: "R$ 25,80", busca: "6 min (2,1 km)", viagem: "18 min (9,4 km)", titulo: "Vale a pena", cor: V, brilho: "rgba(140,240,43,.22)", luz: 0,
+    caixas: [["R$ 2,24", "por km", V, "#0A301D"], ["R$ 65", "por hora"], ["★ 4,96", "passageiro"]],
     rodape: "R$ 25,80 · 24 min no total · 11,5 km", lucro: "Sobra R$ 15,68 no bolso" },
   { nome: "R$ 7,78", busca: "4 min (1,6 km)", viagem: "4 min (1,5 km)", titulo: "No limite", cor: A, brilho: "rgba(255,194,26,.2)", luz: 1,
     caixas: [["R$ 2,51", "por km"], ["R$ 58", "por hora"], ["★ 4,88", "passageiro"]],
@@ -358,7 +358,7 @@ const FAROIS = [
 function pintarFarol(f, raiz, luzes, titulo, caixas, extras) {
   raiz.style.setProperty("--cor", f.cor);
   raiz.style.setProperty("--brilho", f.brilho);
-  [...luzes.children].forEach((s, i) => (s.style.background = i === f.luz ? f.cor : "#2C394B"));
+  [...luzes.children].forEach((s, i) => (s.style.background = i === f.luz ? f.cor : "#1D382C"));
   titulo.textContent = f.titulo; titulo.style.color = f.cor;
   caixas.innerHTML = "";
   f.caixas.forEach(([valor, rotulo, cor, fundo]) => {
@@ -402,8 +402,8 @@ function mostrarTeste() {
   });
   [...$("abas").children].forEach((b, i) => {
     const on = i === sinal, f = FAROIS[i];
-    b.style.background = on ? f.cor : "transparent"; b.style.color = on ? "#0D131C" : "#F1F5F9";
-    b.style.borderColor = on ? f.cor : "#2C394B"; b.setAttribute("aria-pressed", on);
+    b.style.background = on ? f.cor : "transparent"; b.style.color = on ? "#04090B" : "#F2F6F3";
+    b.style.borderColor = on ? f.cor : "#1D382C"; b.setAttribute("aria-pressed", on);
   });
 }
 FAROIS.forEach((f, i) => {
