@@ -149,7 +149,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 .apres h1{font-family:var(--tit);font-weight:900;font-stretch:125%;font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-1px;margin:0;max-width:13ch}
 .apres h1 span{display:block;color:var(--muted)}
 .apres-grade{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px;margin-top:56px;align-items:start}
-.apres-cel{display:flex;justify-content:center}
+.apres-cel{display:flex;justify-content:center;align-self:center}
+.beneficios{list-style:none;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--linha2);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+.beneficios li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start}
+.beneficios h3{font-size:17px;font-weight:800;font-stretch:110%;margin:4px 0 4px;line-height:1.2}
+.apres-texto .beneficios p{margin:0;font-size:14px;line-height:1.5;color:#AFC0B7}
+@media (max-width:600px){.beneficios{grid-template-columns:minmax(0,1fr)}}
+.ck{width:28px;height:28px}.ck circle{fill:rgba(140,240,43,.12);stroke:var(--verde);stroke-width:1.5}.ck path{fill:none;stroke:var(--verde);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
 .apres-texto p{font-size:19px;line-height:1.65;color:var(--suave);margin:0 0 20px;max-width:34em}
 .apres-texto p.forte{font-family:var(--tit);font-stretch:112%;font-weight:700;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:var(--texto);margin:32px 0 12px}
 @media (max-width:860px){.apres{padding:80px 0 72px}.apres-grade{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}}
@@ -162,7 +169,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <p>Às vezes, o valor oferecido parece interessante, mas, quando você considera o combustível, a quilometragem e o desgaste do veículo, percebe que está trabalhando muito para ganhar pouco.</p>
       <p class="forte">Foi para mudar isso que nasceu o KmCerto.</p>
       <p>Um aplicativo inteligente, desenvolvido para ajudar motoristas a tomar decisões melhores antes de aceitar uma corrida.</p>
-      <div class="flex" style="gap:12px;margin-top:32px"><a href="#lista" class="btn btn-verde">Quero 7 dias grátis</a><a href="#conta" class="btn btn-linha">Ver a conta que ninguém faz</a></div>
+      <ul class="beneficios">
+        <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Análise em menos de 1 segundo</h3><p>O KmCerto calcula se a oferta compensa, considerando os custos da operação.</p></div></li>
+        <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Sinalização visual</h3><p>Um farol colorido aparece sobre a oferta para facilitar sua decisão.</p></div></li>
+        <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Menos contas, mais praticidade</h3><p>Você não precisa ficar fazendo cálculos enquanto trabalha.</p></div></li>
+        <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Mais controle sobre seus ganhos</h3><p>Identifique corridas que podem comprometer sua rentabilidade.</p></div></li>
+      </ul>
+      <div class="flex" style="gap:12px;margin-top:28px"><a href="#lista" class="btn btn-verde">Quero 7 dias grátis</a><a href="#conta" class="btn btn-linha">Ver a conta que ninguém faz</a></div>
     </div>
     <div class="apres-cel">
       <div class="cel" id="cel" role="img" aria-label="Animação: ofertas de corrida chegando e o farol do KmCerto mudando de cor em cada uma">
@@ -364,7 +377,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 .selos svg{width:18px;height:18px;fill:none;stroke:var(--verde);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
 @media (max-width:600px){.selos ul{justify-content:flex-start;gap:12px 22px}.selos li{font-size:15px;white-space:normal}}
 </style>
-<div class="wrap"><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Análise em menos de 1 segundo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Farol colorido sobre a oferta</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Menos contas, mais praticidade</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Mais controle sobre seus ganhos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Não aceita nem recusa por você</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dados só no seu celular</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Android</li></ul></div>
+<div class="wrap"><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Não aceita nem recusa por você</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dados só no seu celular</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Android</li></ul></div>
 </section>
 
 <footer style="border-top:1px solid var(--linha)"><div class="wrap">
