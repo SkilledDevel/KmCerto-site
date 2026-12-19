@@ -122,7 +122,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 <header>
   <nav class="wrap" aria-label="Principal">
     <a href="#topo" class="marca"><img src="assets/logo.png" alt="" width="40" height="40"><span>Km<b>Certo</b></span></a>
-    <div class="links"><a href="#conta">A conta</a><a href="#simulador">Simulador</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a></div>
+    <div class="links"><a href="#apresentacao">O app</a><a href="#conta">A conta</a><a href="#simulador">Simulador</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a></div>
     <a href="#lista" class="btn btn-verde">Quero testar grátis</a>
   </nav>
 </header>
@@ -165,6 +165,40 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   </div>
 </section>
 
+
+<section id="apresentacao" class="apres">
+<style>
+.apres{padding:112px 0 104px;border-top:1px solid var(--linha);background:radial-gradient(80% 60% at 0% 0%,rgba(140,240,43,.09),rgba(4,9,11,0) 60%),var(--fundo)}
+.apres h2{font-family:var(--tit);font-weight:900;font-stretch:125%;font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-1px;margin:0;max-width:13ch}
+.apres h2 span{display:block;color:var(--muted)}
+.apres-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:72px;margin-top:64px;align-items:start}
+.apres-texto p{font-size:19px;line-height:1.65;color:var(--suave);margin:0 0 20px;max-width:34em}
+.apres-texto p.forte{font-family:var(--tit);font-stretch:112%;font-weight:700;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:var(--texto);margin:32px 0 12px}
+.beneficios{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha2)}
+.beneficios li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:18px;padding:26px 0;border-bottom:1px solid var(--linha2)}
+.beneficios h3{font-size:21px;font-weight:800;font-stretch:112%;margin:4px 0 8px;line-height:1.2}
+.beneficios p{margin:0;font-size:16px;line-height:1.6;color:#AFC0B7}
+.ck{width:36px;height:36px}.ck circle{fill:rgba(140,240,43,.12);stroke:var(--verde);stroke-width:1.5}.ck path{fill:none;stroke:var(--verde);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:860px){.apres{padding:80px 0 72px}.apres-grade{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}}
+</style>
+<div class="wrap">
+  <h2>Você dirige. <span>O KmCerto faz as contas.</span></h2>
+  <div class="apres-grade">
+    <div class="apres-texto">
+      <p>Quem trabalha com Uber e 99 sabe: nem toda corrida que parece boa realmente dá lucro.</p>
+      <p>Às vezes, o valor oferecido parece interessante, mas, quando você considera o combustível, a quilometragem e o desgaste do veículo, percebe que está trabalhando muito para ganhar pouco.</p>
+      <p class="forte">Foi para mudar isso que nasceu o KmCerto.</p>
+      <p>Um aplicativo inteligente, desenvolvido para ajudar motoristas a tomar decisões melhores antes de aceitar uma corrida.</p>
+    </div>
+    <ul class="beneficios">
+      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Análise em menos de 1 segundo</h3><p>O KmCerto calcula se a oferta compensa, considerando os custos da operação.</p></div></li>
+      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Sinalização visual</h3><p>Um farol colorido aparece sobre a oferta para facilitar sua decisão.</p></div></li>
+      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Menos contas, mais praticidade</h3><p>Você não precisa ficar fazendo cálculos enquanto trabalha.</p></div></li>
+      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Mais controle sobre seus ganhos</h3><p>Identifique corridas que podem comprometer sua rentabilidade.</p></div></li>
+    </ul>
+  </div>
+</div>
+</section>
 
 <section id="conta" class="sec"><div class="wrap">
   <h2 class="h2" style="max-width:900px">A corrida maior pagou menos.</h2>
