@@ -121,17 +121,25 @@ details p{margin-top:12px;font-size:16px;line-height:1.6;color:#AFC0B7}
 .so-leitor{position:absolute;left:-9999px}
 .aviso{min-height:24px;font-size:15px;color:#DDF7C8}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:32px;padding-bottom:32px;font-size:14px;color:var(--muted)}
-/* Ajuste ao monitor: em telas grandes a página inteira cresce na mesma proporção; em telas baixas o celular encolhe para caber */
-@media (min-width:1600px) and (min-height:860px){html{zoom:1.15}}
-@media (min-width:1840px) and (min-height:980px){html{zoom:1.3}}
-@media (min-width:2200px) and (min-height:1180px){html{zoom:1.55}}
-@media (min-width:2800px) and (min-height:1500px){html{zoom:1.9}}
-@media (min-width:3400px) and (min-height:1900px){html{zoom:2.3}}
+/* Em telas baixas o celular encolhe para caber (o tamanho geral da página é ajustado pelo script no <head>) */
 @media (min-width:761px) and (max-height:860px){.cel{zoom:.88}}
 @media (min-width:761px) and (max-height:740px){.cel{zoom:.76}}
 @media (max-width:760px){.links{display:none}nav .btn{font-size:14px;padding:0 16px}nav{justify-content:space-between}.sec{padding:72px 0}.card{padding:24px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>
+/* Ajuste ao monitor: a página foi desenhada para 1440 px de largura. Em telas maiores ela cresce
+   na mesma proporção, sem passar do que cabe na altura (monitores largos e baixos não estouram). */
+(function () {
+  function ajustar() {
+    var w = innerWidth, h = innerHeight;
+    var z = w < 1500 ? 1 : Math.max(1, Math.min(w / 1440, h / 620, 2.6));
+    document.documentElement.style.zoom = z > 1.02 ? z.toFixed(3) : "";
+  }
+  ajustar();
+  addEventListener("resize", ajustar);
+})();
+</script>
 </head>
 <body>
 
@@ -145,11 +153,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
 <section id="topo" class="apres">
 <style>
-.apres{padding:72px 0 96px;background:radial-gradient(ellipse 45% 45% at 78% 68%,rgba(140,240,43,.16),rgba(4,9,11,0) 70%),radial-gradient(80% 60% at 0% 0%,rgba(140,240,43,.09),rgba(4,9,11,0) 60%),linear-gradient(160deg,#0A301D 0%,#04090B 45%)}
-.apres h1{font-family:var(--tit);font-weight:900;font-stretch:125%;font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-1px;margin:0;max-width:13ch}
+.apres{padding:48px 0 88px;background:radial-gradient(ellipse 45% 45% at 78% 68%,rgba(140,240,43,.16),rgba(4,9,11,0) 70%),radial-gradient(80% 60% at 0% 0%,rgba(140,240,43,.09),rgba(4,9,11,0) 60%),linear-gradient(160deg,#0A301D 0%,#04090B 45%)}
+.apres h1{font-family:var(--tit);font-weight:900;font-stretch:125%;font-size:clamp(44px,5.6vw,88px);line-height:.92;letter-spacing:-1px;margin:0 0 36px;max-width:13ch}
 .apres h1 span{display:block;color:var(--muted)}
-.apres-grade{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px;margin-top:56px;align-items:start}
-.apres-cel{display:flex;justify-content:center;align-self:center}
+@media (min-width:1100px){.apres h1{font-size:84px}} /* tamanho fixo: o ajuste ao monitor cuida do resto */
+.apres-grade{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;margin-top:8px;align-items:start}
+.apres-cel{display:flex;justify-content:center;align-self:start;position:sticky;top:96px}
 .beneficios{list-style:none;margin:28px 0 0;padding:22px 0 0;border-top:1px solid var(--linha2);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
 .beneficios li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start}
 .beneficios h3{font-size:17px;font-weight:800;font-stretch:110%;margin:4px 0 4px;line-height:1.2}
@@ -159,12 +168,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
 .apres-texto p{font-size:19px;line-height:1.65;color:var(--suave);margin:0 0 20px;max-width:34em}
 .apres-texto p.forte{font-family:var(--tit);font-stretch:112%;font-weight:700;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:var(--texto);margin:32px 0 12px}
-@media (max-width:860px){.apres{padding:80px 0 72px}.apres-grade{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}}
+@media (max-width:860px){.apres-cel{position:static}.apres{padding:40px 0 72px}.apres-grade{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}}
 </style>
 <div class="wrap">
-  <h1>Você dirige. <span>O KmCerto faz as contas.</span></h1>
   <div class="apres-grade">
     <div class="apres-texto">
+      <h1>Você dirige. <span>O KmCerto faz as contas.</span></h1>
       <p>Quem trabalha com Uber e 99 sabe: nem toda corrida que parece boa realmente dá lucro.</p>
       <p>Às vezes, o valor oferecido parece interessante, mas, quando você considera o combustível, a quilometragem e o desgaste do veículo, percebe que está trabalhando muito para ganhar pouco.</p>
       <p class="forte">Foi para mudar isso que nasceu o KmCerto.</p>
