@@ -54,20 +54,37 @@ nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 .confia{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
 .cel{position:relative;width:320px;height:650px;max-width:100%;border-radius:46px;background:#020506;padding:12px;box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 0 1px var(--linha2),0 0 80px var(--brilho,rgba(140,240,43,.22));transition:box-shadow .6s}
 .tela{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#061A20}
-.tela svg{position:absolute;inset:0}
-.farol-mini{position:absolute;top:16px;left:12px;right:12px;background:var(--fundo);border:3px solid var(--cor);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:9px;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:opacity .35s,transform .35s,border-color .4s}
+.tela>svg{position:absolute;inset:0}
 .oferta{position:absolute;left:10px;right:10px;bottom:10px;background:var(--texto);color:var(--fundo);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:7px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.oculto .farol-mini{opacity:0;transform:translateY(-12px)}.oculto .oferta{transform:translateY(260px)}
+.oculto .oferta{transform:translateY(260px)}
 .aceitar{position:relative;overflow:hidden;margin-top:4px;background:var(--fundo);color:var(--texto);font-weight:700;text-align:center;padding:12px;border-radius:12px;font-size:14px}
 .aceitar i{position:absolute;inset:0;background:#163325;transform-origin:left;animation:conta 3.2s linear infinite}.aceitar span{position:relative}
 @keyframes conta{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-/* farol (quadros) */
-.luzes{display:flex;gap:4px;background:#020506;border-radius:999px;padding:4px 6px}.luzes span{width:11px;height:11px;border-radius:50%;background:var(--linha2);transition:background .3s}
-.caixas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
-.cx{background:#0E1E18;border:1px solid #0E1E18;border-radius:10px;padding:7px 2px}.cx b{display:block;font-family:var(--tit);font-size:16px}.cx small{font-size:9px;color:#AFC0B7}
-.cx.fora{border-color:currentColor}.cx.fora small{color:inherit}
-.farol-grande .luzes{gap:6px;padding:6px 9px}.farol-grande .luzes span{width:16px;height:16px}
-.farol-grande .caixas{gap:10px}.farol-grande .cx{border-width:2px;border-radius:14px;padding:12px 4px}.farol-grande .cx b{font-size:26px}.farol-grande .cx small{font-size:12px}
+/* farol: o mesmo modelo do app (luzes na vertical, leituras com linhas finas, trechos, rodapé e linha de tempo) */
+.fa{--cor:#8CF02B;--e:1;background:rgba(5,8,7,.97);border:1.5px solid var(--cor);border-radius:calc(20px*var(--e));overflow:hidden;color:#EDF5EF;box-shadow:0 0 calc(30px*var(--e)) color-mix(in srgb,var(--cor) 35%,transparent),0 18px 40px rgba(0,0,0,.5);transition:border-color .35s,box-shadow .35s,opacity .35s,transform .35s;text-align:left;font-family:Archivo,sans-serif}
+.fa-corpo{display:flex;align-items:center;gap:calc(12px*var(--e));padding:calc(11px*var(--e)) calc(13px*var(--e)) calc(10px*var(--e))}
+.fa-luzes{display:flex;flex-direction:column;gap:calc(4px*var(--e));padding:calc(5px*var(--e)) calc(4px*var(--e));background:#000;border:1px solid #1C2A24;border-radius:99px;flex:none}
+.fa-luzes i{display:block;width:calc(10px*var(--e));height:calc(10px*var(--e));border-radius:50%;background:#1C2A24;transition:background .3s,box-shadow .3s}
+.fa-col{flex:1;min-width:0}
+.fa-leit{display:flex}
+.fa-leit>div{flex:1;min-width:0;overflow:hidden;padding-left:calc(10px*var(--e));border-left:1px solid #1C2A24}.fa-leit>div:first-child{padding-left:0;border:0}
+.fa-leit b{display:block;font-family:var(--tit);font-stretch:104%;font-weight:800;font-size:calc(19px*var(--e));line-height:1.1;white-space:nowrap}
+.fa-leit small{display:block;font-size:calc(10px*var(--e));color:#7E978B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fa-leit .fora small{color:inherit;font-weight:700}
+.fa-trechos{display:flex;gap:calc(8px*var(--e));margin-top:calc(8px*var(--e))}
+.fa-trechos>div{flex:1;min-width:0;font-size:calc(12px*var(--e));font-weight:700;white-space:nowrap}
+.fa-trechos small{display:block;font-size:calc(9.5px*var(--e));font-weight:500;color:#7E978B;overflow:hidden;text-overflow:ellipsis}
+.fa svg{width:1.05em;height:1.05em;vertical-align:-.15em;flex:none}
+.fa-det{margin-top:calc(5px*var(--e));font-size:calc(11px*var(--e));color:#A9BDB2}
+.fa-par{margin-top:calc(4px*var(--e));font-size:calc(11px*var(--e));font-weight:700;color:#FFC21A}
+.fa-pe{display:flex;justify-content:space-between;gap:10px;padding:calc(7px*var(--e)) calc(13px*var(--e));border-top:1px solid #1C2A24;font-size:calc(11px*var(--e))}
+.fa-pe span:last-child{font-weight:700;white-space:nowrap}
+.fa-tempo{height:3px;background:#16231E}.fa-tempo i{display:block;height:100%;background:var(--cor);transform-origin:left}
+.fa-mini{position:absolute;top:14px;left:10px;right:10px;--e:.92}.fa-mini .fa-leit b{font-stretch:96%}
+.fa-grande{width:100%;max-width:470px;--e:1.45}
+@media (max-width:600px){.fa-grande{--e:.98}.fa-grande .fa-leit b{font-stretch:100%}}
+.oculto .fa-mini{opacity:0;transform:translateY(-12px)}
+@keyframes tempo{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 /* faixa */
 .faixa{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:18px 0;overflow:hidden}
 .faixa div{display:flex;gap:48px;width:max-content;animation:rola 38s linear infinite;font-family:var(--tit);font-weight:600;font-size:20px;color:var(--muted);white-space:nowrap}
@@ -78,7 +95,6 @@ nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 .barra-h{height:12px;border-radius:99px;background:#14281F;overflow:hidden}.barra-h i{display:block;height:100%;width:0;border-radius:99px;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
 /* teste */
 .aba{font-family:Archivo,sans-serif;font-size:15px;font-weight:700;min-height:46px;padding:0 20px;border-radius:999px;cursor:pointer;border:1px solid var(--linha2);background:transparent;color:var(--texto);transition:background .25s,color .25s,border-color .25s}
-.farol-grande{width:100%;max-width:460px;background:var(--fundo);border:4px solid var(--cor);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 70px var(--brilho);transition:border-color .35s,box-shadow .35s}
 /* simulador */
 .campo label{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--suave);margin-bottom:6px}.campo label b{color:var(--texto);font-size:17px}
 input[type=range]{width:100%;accent-color:var(--verde);height:28px;cursor:pointer}
@@ -147,11 +163,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
             <path id="rota" d="M70 250 C130 260 160 300 205 330 S240 380 230 410" stroke="#8CF02B" stroke-width="5" fill="none" stroke-linecap="round" style="transition:stroke .6s"/>
             <circle cx="70" cy="250" r="8" fill="#F2F6F3"/><circle id="destino" cx="230" cy="410" r="8" fill="#8CF02B" style="transition:fill .6s"/>
           </svg>
-          <div class="farol-mini" id="hFarol">
-            <div style="display:flex;align-items:center;gap:9px"><span class="luzes" id="hLuzes"><span></span><span></span><span></span></span><span id="hTitulo" style="font-family:var(--tit);font-weight:700;font-size:16px"></span></div>
-            <div class="caixas" id="hCaixas"></div>
-            <div id="hLucro" style="font-size:11px;font-weight:600;text-align:center"></div>
-          </div>
+          <div class="fa fa-mini" id="hFarol"></div>
           <div class="oferta">
             <span style="font-size:12px;font-weight:600;color:#475569">Nova oferta de corrida</span>
             <span id="hValor" style="font-family:var(--tit);font-weight:700;font-size:32px;line-height:1"></span>
@@ -241,16 +253,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   <div style="background:var(--g-verde);border:1px solid #2C6E2A;border-radius:32px;padding:clamp(24px,4vw,56px);display:flex;flex-wrap:wrap;gap:48px;align-items:center">
     <div style="flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:18px">
       <h2 class="h2" style="font-size:clamp(30px,3.8vw,46px)">Toque numa oferta e veja o que o farol mostraria.</h2>
-      <p class="lead" style="font-size:17px">Neste exemplo, os mínimos são R$ 1,65 por km, R$ 58 por hora e corrida acima de R$ 8. O que ficar abaixo aparece na cor do farol, com o limite ao lado.</p>
+      <p class="lead" style="font-size:17px">Neste exemplo, os mínimos são R$ 1,65 por km, R$ 58 por hora e corrida acima de R$ 8. O que ficar abaixo aparece na cor do farol, com o limite logo embaixo.</p>
       <div class="flex" style="gap:10px" id="abas" role="group" aria-label="Escolha uma oferta"></div>
     </div>
     <div style="flex:1 1 400px;min-width:0;display:flex;justify-content:center">
-      <div class="farol-grande" id="fFarol" aria-live="polite">
-        <div style="display:flex;align-items:center;gap:12px"><span class="luzes" id="fLuzes"><span></span><span></span><span></span></span><span id="fTitulo" style="font-family:var(--tit);font-weight:700;font-size:26px"></span></div>
-        <div class="caixas" id="fCaixas"></div>
-        <div id="fRodape" style="font-size:15px;color:#AFC0B7;text-align:center"></div>
-        <div id="fLucro" style="font-size:16px;font-weight:700;text-align:center"></div>
-      </div>
+      <div class="fa fa-grande" id="fFarol" aria-live="polite"></div>
     </div>
   </div>
 </div></section>
@@ -385,45 +392,56 @@ const brl = (v, c) => "R$ " + v.toLocaleString("pt-BR", { minimumFractionDigits:
 const $ = (id) => document.getElementById(id);
 const V = "#8CF02B", A = "#FFC21A", R = "#FE2750";
 
-const FAROIS = [
-  { nome: "R$ 25,80", busca: "6 min (2,1 km)", viagem: "18 min (9,4 km)", titulo: "Vale a pena", cor: V, brilho: "rgba(140,240,43,.22)", luz: 0,
-    caixas: [["R$ 2,24", "por km", V, "#0A301D"], ["R$ 65", "por hora"], ["★ 4,96", "passageiro"]],
-    rodape: "R$ 25,80 · 24 min no total · 11,5 km", lucro: "Sobra R$ 15,68 no bolso" },
-  { nome: "R$ 7,78", busca: "4 min (1,6 km)", viagem: "4 min (1,5 km)", titulo: "No limite", cor: A, brilho: "rgba(255,194,26,.2)", luz: 1,
-    caixas: [["R$ 2,51", "por km"], ["R$ 58", "por hora"], ["★ 4,88", "passageiro"]],
-    rodape: "R$ 7,78 (mín. R$ 8,00) · 8 min no total · 3,1 km", lucro: "Sobra R$ 5,05 no bolso" },
-  { nome: "R$ 27,69", busca: "7 min (2 km)", viagem: "31 min (22,7 km)", titulo: "Abaixo do seu mínimo", cor: R, brilho: "rgba(254,39,80,.2)", luz: 2,
-    caixas: [["R$ 1,12", "mín. R$ 1,65", R, "#3A1420"], ["R$ 44", "mín. R$ 58", R, "#3A1420"], ["★ 4,98", "passageiro"]],
-    rodape: "R$ 27,69 · 38 min no total · 24,7 km", lucro: "Sobra só R$ 5,95 no bolso" },
-];
+const IC = {
+  estrela: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 6.1 6.6.7-5 4.5 1.5 6.5L12 17.2l-5.9 3.4 1.5-6.5-5-4.5 6.6-.7z"/></svg>',
+  pessoa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="7.1" r="3.6"/><path d="M5 20.5C5 16 8 13.8 12 13.8s7 2.2 7 6.7"/></svg>',
+  bandeira: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 21V3.5M6 4h4v3h4V4h4v9h-4v-3h-4v3H6"/></svg>',
+  seta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>',
+  parada: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4M6 4h11l-2.5 4 2.5 4H6"/></svg>',
+};
 
-function pintarFarol(f, raiz, luzes, titulo, caixas, extras) {
+/* Os três exemplos, iguais aos do app: [valor, rótulo, cor quando fora do mínimo] */
+const FAROIS = [
+  { nome: "R$ 25,80", busca: "6 min (2,1 km)", viagem: "18 min (9,4 km)", cor: V, luz: 0, sinal: "Vale a pena",
+    leit: [["R$ 2,24", "por km", V], ["R$ 65", "por hora"], ["4,96", "passageiro", null, true]],
+    trechoBusca: ["2,1 km · 6 min", "até o passageiro"], trechoViagem: "9,4 km · 18 min",
+    det: "R$ 25,80 · total 11,5 km · 24 min", destino: "Vila Modelo", sobra: "Sobra R$ 15,68" },
+  { nome: "R$ 7,78", busca: "4 min (1,6 km)", viagem: "4 min (1,5 km)", cor: A, luz: 1, sinal: "No limite",
+    leit: [["R$ 2,51", "por km"], ["R$ 58", "por hora"], ["4,88", "passageiro", null, true]],
+    trechoBusca: ["1,6 km · 4 min", "até o passageiro"], trechoViagem: "1,5 km · 4 min",
+    det: '<b style="color:#FFC21A">R$ 7,78 (mín. R$ 8,00)</b> · total 3,1 km · 8 min', destino: "Centro", sobra: "Sobra R$ 5,05" },
+  { nome: "R$ 27,69", busca: "7 min (2 km)", viagem: "31 min (22,7 km)", cor: R, luz: 2, sinal: "Abaixo do seu mínimo",
+    leit: [["R$ 1,12", "mín. R$ 1,65", R], ["R$ 44", "mín. R$ 58", R], ["4,98", "passageiro", null, true]],
+    trechoBusca: ["2 km · 7 min", "até o passageiro"], trechoViagem: "22,7 km · 31 min", parada: "Possui parada (1)",
+    det: "R$ 27,69 · total 24,7 km · 38 min", destino: "Jardim Distante", sobra: "Sobra só R$ 5,95" },
+];
+const ORDEM_LUZ = [V, A, R];
+
+/* Monta o farol a partir dos dados fixos acima (sem nada vindo de fora) */
+function pintarFarol(f, raiz, duracao) {
   raiz.style.setProperty("--cor", f.cor);
-  raiz.style.setProperty("--brilho", f.brilho);
-  [...luzes.children].forEach((s, i) => (s.style.background = i === f.luz ? f.cor : "#1D382C"));
-  titulo.textContent = f.titulo; titulo.style.color = f.cor;
-  caixas.innerHTML = "";
-  f.caixas.forEach(([valor, rotulo, cor, fundo]) => {
-    const d = document.createElement("div");
-    d.className = "cx" + (cor ? " fora" : "");
-    if (cor) { d.style.color = cor; d.style.background = fundo; }
-    const b = document.createElement("b"); b.textContent = valor;
-    const s = document.createElement("small"); s.textContent = rotulo;
-    d.append(b, s); caixas.append(d);
-  });
-  extras(f);
+  raiz.setAttribute("aria-label", f.sinal + ". " + f.leit[0][0] + " " + f.leit[0][1]);
+  const luzes = ORDEM_LUZ.map((c, i) => `<i style="${i === f.luz ? `background:${c};box-shadow:0 0 10px ${c}` : ""}"></i>`).join("");
+  const leit = f.leit.map(([v, r, cor, nota]) =>
+    `<div class="${cor && r.startsWith("mín") ? "fora" : ""}" style="${cor ? "color:" + cor : ""}"><b>${nota ? `<span style="color:${cor || "#EDF5EF"}">${IC.estrela}</span> ` : ""}${v}</b><small>${r}</small></div>`).join("");
+  raiz.innerHTML =
+    `<div class="fa-corpo"><div class="fa-luzes">${luzes}</div><div class="fa-col">
+       <div class="fa-leit">${leit}</div>
+       <div class="fa-trechos"><div>${IC.pessoa} ${f.trechoBusca[0]}<small>${f.trechoBusca[1]}</small></div><div>${IC.bandeira} ${f.trechoViagem}<small>viagem até o destino</small></div></div>
+       <div class="fa-det">${f.det}</div>
+       ${f.parada ? `<div class="fa-par">${IC.parada} ${f.parada}</div>` : ""}
+     </div></div>
+     <div class="fa-pe"><span>${IC.seta} ${f.destino}</span><span style="color:${f.cor}">${f.sobra}</span></div>
+     <div class="fa-tempo"><i style="${duracao && !semMovimento.matches ? `animation:tempo ${duracao}ms linear forwards` : ""}"></i></div>`;
 }
 
 /* Celular da abertura: ofertas chegando em sequência */
 let heroI = 0, ciclo = null;
 function mostrarHero() {
   const f = FAROIS[heroI];
-  pintarFarol(f, $("hFarol"), $("hLuzes"), $("hTitulo"), $("hCaixas"), (f) => {
-    $("hLucro").textContent = f.lucro; $("hLucro").style.color = f.cor;
-    $("hValor").textContent = f.nome; $("hBusca").textContent = f.busca; $("hViagem").textContent = f.viagem;
-    $("rota").style.stroke = f.cor; $("destino").style.fill = f.cor;
-    $("cel").style.setProperty("--brilho", f.brilho);
-  });
+  pintarFarol(f, $("hFarol"), 3200);
+  $("hValor").textContent = f.nome; $("hBusca").textContent = f.busca; $("hViagem").textContent = f.viagem;
+  $("rota").style.stroke = f.cor; $("destino").style.fill = f.cor;
 }
 function iniciarCiclo() {
   clearInterval(ciclo); $("tela").classList.remove("oculto");
@@ -439,9 +457,7 @@ semMovimento.addEventListener?.("change", iniciarCiclo);
 /* Teste do farol */
 let sinal = 0;
 function mostrarTeste() {
-  pintarFarol(FAROIS[sinal], $("fFarol"), $("fLuzes"), $("fTitulo"), $("fCaixas"), (f) => {
-    $("fRodape").textContent = f.rodape; $("fLucro").textContent = f.lucro; $("fLucro").style.color = f.cor;
-  });
+  pintarFarol(FAROIS[sinal], $("fFarol"), 0);
   [...$("abas").children].forEach((b, i) => {
     const on = i === sinal, f = FAROIS[i];
     b.style.background = on ? f.cor : "transparent"; b.style.color = on ? "#04090B" : "#F2F6F3";
