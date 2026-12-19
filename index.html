@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KmCerto: pare de pagar para dirigir</title>
-<meta name="claude:search" content="Site de lançamento do KmCerto, app Android que mostra um farol verde, amarelo ou vermelho em cima das ofertas de corrida da Uber e da 99. Página quase preta com verde-limão do logo e fonte larga de títulos, celular animado, comparação de lucro real, simulador de ganhos com controles deslizantes, recursos, planos, dúvidas e cadastro na lista de espera. Landing page de aplicativo para motoristas.">
+<meta name="claude:search" content="Site de lançamento do KmCerto, app Android que mostra um farol verde, amarelo ou vermelho em cima das ofertas de corrida da Uber e da 99. Abre com o título grande Você dirige, o KmCerto faz as contas. Página quase preta com verde-limão do logo e fonte larga de títulos, celular animado, comparação de lucro real, simulador de ganhos com controles deslizantes, recursos, planos, dúvidas e cadastro na lista de espera. Landing page de aplicativo para motoristas.">
 <meta name="description" content="O KmCerto mostra um farol em cima da oferta da Uber e da 99: verde, amarelo ou vermelho, conforme o seu lucro real por km. Fechamento do dia, metas e controle financeiro para motoristas de app.">
 <meta name="theme-color" content="#04090B">
 <meta property="og:type" content="website">
@@ -127,9 +127,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 @media (min-width:2200px) and (min-height:1180px){html{zoom:1.55}}
 @media (min-width:2800px) and (min-height:1500px){html{zoom:1.9}}
 @media (min-width:3400px) and (min-height:1900px){html{zoom:2.3}}
-@media (min-width:761px) and (max-height:860px){.hero .wrap{padding-top:40px;padding-bottom:56px}.cel{zoom:.88}}
-@media (min-width:761px) and (max-height:740px){.cel{zoom:.76}.hero .wrap{padding-top:28px;padding-bottom:40px}}
-@media (max-width:760px){.links{display:none}nav .btn{font-size:14px;padding:0 16px}nav{justify-content:space-between}.sec{padding:72px 0}.hero .wrap{padding-top:48px;gap:40px}.card{padding:24px}}
+@media (min-width:761px) and (max-height:860px){.cel{zoom:.88}}
+@media (min-width:761px) and (max-height:740px){.cel{zoom:.76}}
+@media (max-width:760px){.links{display:none}nav .btn{font-size:14px;padding:0 16px}nav{justify-content:space-between}.sec{padding:72px 0}.card{padding:24px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -138,21 +138,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 <header>
   <nav class="wrap" aria-label="Principal">
     <a href="#topo" class="marca"><img src="assets/logo.png" alt="" width="40" height="40"><span>Km<b>Certo</b></span></a>
-    <div class="links"><a href="#apresentacao">O app</a><a href="#conta">A conta</a><a href="#simulador">Simulador</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a></div>
+    <div class="links"><a href="#topo">O app</a><a href="#conta">A conta</a><a href="#simulador">Simulador</a><a href="#recursos">Recursos</a><a href="#planos">Planos</a></div>
     <a href="#lista" class="btn btn-verde">Quero testar grátis</a>
   </nav>
 </header>
 
-<main>
-<section id="topo" class="hero">
-  <div class="wrap">
-    <div style="flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:24px">
-      <h1 class="h1">Pare de pagar para dirigir.</h1>
-      <p style="font-size:20px;line-height:1.55;color:var(--suave);max-width:560px">Feito para quem roda Uber e 99. Muita corrida que parece boa mal cobre o combustível e o desgaste do seu carro. O KmCerto faz essa conta em menos de 1 segundo e acende um farol em cima da oferta. <b style="color:var(--texto)">Você só olha a cor.</b></p>
-      <div class="flex" style="gap:12px"><a href="#lista" class="btn btn-verde">Quero 7 dias grátis</a><a href="#conta" class="btn btn-linha">Ver a conta que ninguém faz</a></div>
-      <div class="confia"><span>✓ Não aceita nem recusa por você</span><span>✓ Dados só no seu celular</span><span>✓ Android</span></div>
+<section id="topo" class="apres">
+<style>
+.apres{padding:72px 0 96px;background:radial-gradient(ellipse 45% 45% at 78% 68%,rgba(140,240,43,.16),rgba(4,9,11,0) 70%),radial-gradient(80% 60% at 0% 0%,rgba(140,240,43,.09),rgba(4,9,11,0) 60%),linear-gradient(160deg,#0A301D 0%,#04090B 45%)}
+.apres h1{font-family:var(--tit);font-weight:900;font-stretch:125%;font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-1px;margin:0;max-width:13ch}
+.apres h1 span{display:block;color:var(--muted)}
+.apres-grade{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px;margin-top:56px;align-items:start}
+.apres-cel{display:flex;justify-content:center}
+.apres-texto p{font-size:19px;line-height:1.65;color:var(--suave);margin:0 0 20px;max-width:34em}
+.apres-texto p.forte{font-family:var(--tit);font-stretch:112%;font-weight:700;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:var(--texto);margin:32px 0 12px}
+@media (max-width:860px){.apres{padding:80px 0 72px}.apres-grade{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}}
+</style>
+<div class="wrap">
+  <h1>Você dirige. <span>O KmCerto faz as contas.</span></h1>
+  <div class="apres-grade">
+    <div class="apres-texto">
+      <p>Quem trabalha com Uber e 99 sabe: nem toda corrida que parece boa realmente dá lucro.</p>
+      <p>Às vezes, o valor oferecido parece interessante, mas, quando você considera o combustível, a quilometragem e o desgaste do veículo, percebe que está trabalhando muito para ganhar pouco.</p>
+      <p class="forte">Foi para mudar isso que nasceu o KmCerto.</p>
+      <p>Um aplicativo inteligente, desenvolvido para ajudar motoristas a tomar decisões melhores antes de aceitar uma corrida.</p>
+      <div class="flex" style="gap:12px;margin-top:32px"><a href="#lista" class="btn btn-verde">Quero 7 dias grátis</a><a href="#conta" class="btn btn-linha">Ver a conta que ninguém faz</a></div>
     </div>
-    <div style="flex:1 1 340px;min-width:0;display:flex;justify-content:center">
+    <div class="apres-cel">
       <div class="cel" id="cel" role="img" aria-label="Animação: ofertas de corrida chegando e o farol do KmCerto mudando de cor em cada uma">
         <div class="tela" id="tela">
           <svg aria-hidden="true" width="296" height="626" viewBox="0 0 296 626">
@@ -175,42 +187,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       </div>
     </div>
   </div>
-</section>
-
-
-<section id="apresentacao" class="apres">
-<style>
-.apres{padding:112px 0 104px;border-top:1px solid var(--linha);background:radial-gradient(80% 60% at 0% 0%,rgba(140,240,43,.09),rgba(4,9,11,0) 60%),var(--fundo)}
-.apres h2{font-family:var(--tit);font-weight:900;font-stretch:125%;font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-1px;margin:0;max-width:13ch}
-.apres h2 span{display:block;color:var(--muted)}
-.apres-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:72px;margin-top:64px;align-items:start}
-.apres-texto p{font-size:19px;line-height:1.65;color:var(--suave);margin:0 0 20px;max-width:34em}
-.apres-texto p.forte{font-family:var(--tit);font-stretch:112%;font-weight:700;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:var(--texto);margin:32px 0 12px}
-.beneficios{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha2)}
-.beneficios li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:18px;padding:26px 0;border-bottom:1px solid var(--linha2)}
-.beneficios h3{font-size:21px;font-weight:800;font-stretch:112%;margin:4px 0 8px;line-height:1.2}
-.beneficios p{margin:0;font-size:16px;line-height:1.6;color:#AFC0B7}
-.ck{width:36px;height:36px}.ck circle{fill:rgba(140,240,43,.12);stroke:var(--verde);stroke-width:1.5}.ck path{fill:none;stroke:var(--verde);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-@media (max-width:860px){.apres{padding:80px 0 72px}.apres-grade{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:40px}}
-</style>
-<div class="wrap">
-  <h2>Você dirige. <span>O KmCerto faz as contas.</span></h2>
-  <div class="apres-grade">
-    <div class="apres-texto">
-      <p>Quem trabalha com Uber e 99 sabe: nem toda corrida que parece boa realmente dá lucro.</p>
-      <p>Às vezes, o valor oferecido parece interessante, mas, quando você considera o combustível, a quilometragem e o desgaste do veículo, percebe que está trabalhando muito para ganhar pouco.</p>
-      <p class="forte">Foi para mudar isso que nasceu o KmCerto.</p>
-      <p>Um aplicativo inteligente, desenvolvido para ajudar motoristas a tomar decisões melhores antes de aceitar uma corrida.</p>
-    </div>
-    <ul class="beneficios">
-      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Análise em menos de 1 segundo</h3><p>O KmCerto calcula se a oferta compensa, considerando os custos da operação.</p></div></li>
-      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Sinalização visual</h3><p>Um farol colorido aparece sobre a oferta para facilitar sua decisão.</p></div></li>
-      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Menos contas, mais praticidade</h3><p>Você não precisa ficar fazendo cálculos enquanto trabalha.</p></div></li>
-      <li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17.5 8.5"/></svg><div><h3>Mais controle sobre seus ganhos</h3><p>Identifique corridas que podem comprometer sua rentabilidade.</p></div></li>
-    </ul>
-  </div>
 </div>
 </section>
+
+
+<main>
+
 
 <section id="conta" class="sec"><div class="wrap">
   <h2 class="h2" style="max-width:900px">A corrida maior pagou menos.</h2>
@@ -373,6 +355,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
   </div>
 </div></section>
 </main>
+
+<section class="selos" aria-label="O que o KmCerto garante">
+<style>
+.selos{border-top:1px solid var(--linha);padding:28px 0}
+.selos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 30px}
+.selos li{display:flex;align-items:center;gap:8px;font-size:16px;color:#AFC0B7;white-space:nowrap}
+.selos svg{width:18px;height:18px;fill:none;stroke:var(--verde);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (max-width:600px){.selos ul{justify-content:flex-start;gap:12px 22px}.selos li{font-size:15px;white-space:normal}}
+</style>
+<div class="wrap"><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Análise em menos de 1 segundo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Farol colorido sobre a oferta</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Menos contas, mais praticidade</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Mais controle sobre seus ganhos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Não aceita nem recusa por você</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Dados só no seu celular</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Android</li></ul></div>
+</section>
 
 <footer style="border-top:1px solid var(--linha)"><div class="wrap">
   <span class="marca" style="font-size:18px"><span>Km<b>Certo</b></span></span>
