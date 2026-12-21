@@ -79,6 +79,7 @@ nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 .fa-par{margin-top:calc(4px*var(--e));font-size:calc(11px*var(--e));font-weight:700;color:#FFC21A}
 .fa-pe{display:flex;justify-content:space-between;gap:10px;padding:calc(7px*var(--e)) calc(13px*var(--e));border-top:1px solid #1C2A24;font-size:calc(11px*var(--e))}
 .fa-pe span:last-child{font-weight:700;white-space:nowrap}
+.fa-pe span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fa-tempo{height:3px;background:#16231E}.fa-tempo i{display:block;height:100%;background:var(--cor);transform-origin:left}
 .fa-mini{position:absolute;top:14px;left:10px;right:10px;--e:.92}.fa-mini .fa-leit b{font-stretch:96%}
 .fa-grande{width:100%;max-width:470px;--e:1.45}
@@ -418,17 +419,17 @@ const IC = {
 /* Os três exemplos, iguais aos do app: [valor, rótulo, cor quando fora do mínimo] */
 const FAROIS = [
   { nome: "R$ 25,80", busca: "6 min (2,1 km)", viagem: "18 min (9,4 km)", cor: V, luz: 0, sinal: "Vale a pena",
-    leit: [["R$ 2,24", "por km", V], ["R$ 65", "por hora"], ["4,96", "passageiro", null, true]],
+    leit: [["R$ 2,24", "por km", V], ["R$ 65", "por hora"], ["4,96", "328 viagens", null, true]],
     trechoBusca: ["2,1 km · 6 min", "até o passageiro"], trechoViagem: "9,4 km · 18 min",
-    det: "R$ 25,80 · total 11,5 km · 24 min", destino: "Vila Modelo", sobra: "Sobra R$ 15,68" },
+    det: "R$ 25,80 · total 11,5 km · 24 min", destino: "Vila Modelo, Campinas", sobra: "Sobra R$ 15,68" },
   { nome: "R$ 7,78", busca: "4 min (1,6 km)", viagem: "4 min (1,5 km)", cor: A, luz: 1, sinal: "No limite",
-    leit: [["R$ 2,51", "por km"], ["R$ 58", "por hora"], ["4,88", "passageiro", null, true]],
+    leit: [["R$ 2,51", "por km"], ["R$ 58", "por hora"], ["4,88", "1.204 viagens", null, true]],
     trechoBusca: ["1,6 km · 4 min", "até o passageiro"], trechoViagem: "1,5 km · 4 min",
-    det: '<b style="color:#FFC21A">R$ 7,78 (mín. R$ 8,00)</b> · total 3,1 km · 8 min', destino: "Centro", sobra: "Sobra R$ 5,05" },
+    det: '<b style="color:#FFC21A">R$ 7,78 (mín. R$ 8,00)</b> · total 3,1 km · 8 min', destino: "Cambuí, Campinas", sobra: "Sobra R$ 5,05" },
   { nome: "R$ 27,69", busca: "7 min (2 km)", viagem: "31 min (22,7 km)", cor: R, luz: 2, sinal: "Abaixo do seu mínimo",
-    leit: [["R$ 1,12", "mín. R$ 1,65", R], ["R$ 44", "mín. R$ 58", R], ["4,98", "passageiro", null, true]],
+    leit: [["R$ 1,12", "mín. R$ 1,65", R], ["R$ 44", "mín. R$ 58", R], ["4,98", "57 viagens", null, true]],
     trechoBusca: ["2 km · 7 min", "até o passageiro"], trechoViagem: "22,7 km · 31 min", parada: "Possui parada (1)",
-    det: "R$ 27,69 · total 24,7 km · 38 min", destino: "Jardim Distante", sobra: "Sobra só R$ 5,95" },
+    det: "R$ 27,69 · total 24,7 km · 38 min", destino: "Jardim Amanda, Hortolândia", sobra: "Sobra só R$ 5,95" },
 ];
 const ORDEM_LUZ = [V, A, R];
 
