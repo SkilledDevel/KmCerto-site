@@ -1,6 +1,6 @@
 # Site do KmCerto
 
-Site de apresentação do KmCerto (https://skilleddevel.github.io/kmcerto-site/).
+Site de apresentação do KmCerto (https://skilleddevel.github.io/KmCerto-site/).
 
 - `index.html`: página principal (animações, teste do farol e simulador em JavaScript puro).
 - `privacidade.html`: política de privacidade, usada também pelo app e pela Play Store.
