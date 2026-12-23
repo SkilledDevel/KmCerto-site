@@ -1,4 +1,4 @@
-"""Gera KmCerto-site.html: o site inteiro num arquivo só (imagens, fonte e política de privacidade embutidas)."""
+"""Gera PartiuLucro-site.html: o site inteiro num arquivo só (imagens, fonte e política de privacidade embutidas)."""
 import base64, io, re, sys
 from PIL import Image
 
@@ -30,11 +30,11 @@ priv = f'''
 .priv-topo a{{color:#F2F6F3;font-weight:700;border:1px solid #1D382C;border-radius:99px;padding:10px 18px}}
 {chr(10).join(regras)}
 </style>
-<div class="priv-topo"><span class="marca" style="font-size:20px"><img src="{logo}" alt="" width="32" height="32" style="border-radius:8px"><span>Km<b>Certo</b></span></span><a href="#">Voltar ao site</a></div>
+<div class="priv-topo"><span class="marca" style="font-size:20px"><img src="{logo}" alt="" width="32" height="32" style="border-radius:8px"><span>Partiu <b>Lucro</b></span></span><a href="#">Voltar ao site</a></div>
 <div class="wrap" style="padding-bottom:72px">{corpo}</div>
 </section>
 '''
 s = s.replace('privacidade.html', '#privacidade').replace('</body>', priv + '</body>', 1)
-saida = sys.argv[1] if len(sys.argv) > 1 else 'KmCerto-site.html'
+saida = sys.argv[1] if len(sys.argv) > 1 else 'PartiuLucro-site.html'
 open(saida, 'w').write(s)
 print(saida, len(s) // 1024, 'KB')
