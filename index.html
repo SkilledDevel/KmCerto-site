@@ -61,7 +61,7 @@ nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 .aceitar{position:relative;overflow:hidden;margin-top:4px;background:var(--fundo);color:var(--texto);font-weight:700;text-align:center;padding:12px;border-radius:12px;font-size:14px}
 .aceitar i{position:absolute;inset:0;background:#163325;transform-origin:left;animation:conta 3.2s linear infinite}.aceitar span{position:relative}
 @keyframes conta{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-/* farol: o mesmo modelo do app (luzes na vertical, leituras com linhas finas, trechos, rodapé e linha de tempo) */
+/* farol: o mesmo modelo do app (luzes na vertical, leituras com linhas finas, detalhes, rodapé e linha de tempo) */
 .fa{--cor:#8CF02B;--e:1;background:rgba(5,8,7,.97);border:1.5px solid var(--cor);border-radius:calc(20px*var(--e));overflow:hidden;color:#EDF5EF;box-shadow:0 0 calc(30px*var(--e)) color-mix(in srgb,var(--cor) 35%,transparent),0 18px 40px rgba(0,0,0,.5);transition:border-color .35s,box-shadow .35s,opacity .35s,transform .35s;text-align:left;font-family:Archivo,sans-serif}
 .fa-corpo{display:flex;align-items:center;gap:calc(12px*var(--e));padding:calc(11px*var(--e)) calc(13px*var(--e)) calc(10px*var(--e))}
 .fa-luzes{display:flex;flex-direction:column;gap:calc(4px*var(--e));padding:calc(5px*var(--e)) calc(4px*var(--e));background:#000;border:1px solid #1C2A24;border-radius:99px;flex:none}
@@ -72,11 +72,8 @@ nav .btn{min-height:44px;font-size:15px;padding:0 22px;white-space:nowrap}
 .fa-leit b{display:block;font-family:var(--tit);font-stretch:104%;font-weight:800;font-size:calc(19px*var(--e));line-height:1.1;white-space:nowrap}
 .fa-leit small{display:block;font-size:calc(10px*var(--e));color:#7E978B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fa-leit .fora small{color:inherit;font-weight:700}
-.fa-trechos{display:flex;gap:calc(8px*var(--e));margin-top:calc(8px*var(--e))}
-.fa-trechos>div{flex:1;min-width:0;font-size:calc(12px*var(--e));font-weight:700;white-space:nowrap}
-.fa-trechos small{display:block;font-size:calc(9.5px*var(--e));font-weight:500;color:#7E978B;overflow:hidden;text-overflow:ellipsis}
 .fa svg{width:1.05em;height:1.05em;vertical-align:-.15em;flex:none}
-.fa-det{margin-top:calc(5px*var(--e));font-size:calc(11px*var(--e));color:#A9BDB2}
+.fa-det{margin-top:calc(9px*var(--e));font-size:calc(11px*var(--e));color:#A9BDB2}
 .fa-par{margin-top:calc(4px*var(--e));font-size:calc(11px*var(--e));font-weight:700;color:#FFC21A}
 .fa-pe{display:flex;justify-content:space-between;gap:10px;padding:calc(7px*var(--e)) calc(13px*var(--e));border-top:1px solid #1C2A24;font-size:calc(11px*var(--e))}
 .fa-pe span:last-child{font-weight:700;white-space:nowrap}
@@ -339,7 +336,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 
 <section class="sec" style="background:linear-gradient(180deg,#04090B 0%,#0A301D 100%);border-top:1px solid var(--linha)"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px">
   <div style="display:flex;flex-direction:column;gap:12px"><h2 style="font-weight:800;font-size:34px;line-height:1.08">Em 2 minutos está pronto para rodar.</h2></div>
-  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--verde)">1</span><h3 style="font-size:20px">Diga quanto vale o seu km</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">R$/km, R$/hora, nota e busca máxima. Ou escolha um perfil pronto.</p></div>
+  <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--verde)">1</span><h3 style="font-size:20px">Diga quanto vale o seu km</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">R$/km, R$/hora, valor e nota mínimos. Ou escolha um perfil pronto.</p></div>
   <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--amarelo)">2</span><h3 style="font-size:20px">Fique online como sempre</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">Na Uber ou na 99. O Partiu Lucro lê cada oferta sozinho.</p></div>
   <div style="display:flex;flex-direction:column;gap:8px"><span class="num" style="font-size:48px;color:var(--vermelho)">3</span><h3 style="font-size:20px">Olhe a cor e decida</h3><p style="font-size:15px;line-height:1.6;color:#AFC0B7">A decisão é sempre sua. Ele nunca aceita nem recusa por você.</p></div>
 </div></section>
@@ -435,15 +432,13 @@ const IC = {
 const FAROIS = [
   { nome: "R$ 25,80", busca: "6 min (2,1 km)", viagem: "18 min (9,4 km)", cor: V, luz: 0, sinal: "Vale a pena",
     leit: [["R$ 2,24", "por km", V], ["R$ 65", "por hora"], ["4,96", "328 viagens", null, true]],
-    trechoBusca: ["2,1 km · 6 min", "até o passageiro"], trechoViagem: "9,4 km · 18 min",
     det: "R$ 25,80 · total 11,5 km · 24 min", destino: "Vila Modelo, Campinas", sobra: "Sobra R$ 15,68" },
   { nome: "R$ 7,78", busca: "4 min (1,6 km)", viagem: "4 min (1,5 km)", cor: A, luz: 1, sinal: "No limite",
     leit: [["R$ 2,51", "por km"], ["R$ 58", "por hora"], ["4,88", "1.204 viagens", null, true]],
-    trechoBusca: ["1,6 km · 4 min", "até o passageiro"], trechoViagem: "1,5 km · 4 min",
     det: '<b style="color:#FFC21A">R$ 7,78 (mín. R$ 8,00)</b> · total 3,1 km · 8 min', destino: "Cambuí, Campinas", sobra: "Sobra R$ 5,05" },
   { nome: "R$ 27,69", busca: "7 min (2 km)", viagem: "31 min (22,7 km)", cor: R, luz: 2, sinal: "Abaixo do seu mínimo",
     leit: [["R$ 1,12", "mín. R$ 1,65", R], ["R$ 44", "mín. R$ 58", R], ["4,98", "57 viagens", null, true]],
-    trechoBusca: ["2 km · 7 min", "até o passageiro"], trechoViagem: "22,7 km · 31 min", parada: "Possui parada (1)",
+    parada: "Possui parada (1)",
     det: "R$ 27,69 · total 24,7 km · 38 min", destino: "Jardim Amanda, Hortolândia", sobra: "Sobra só R$ 5,95" },
 ];
 const ORDEM_LUZ = [V, A, R];
@@ -458,7 +453,6 @@ function pintarFarol(f, raiz, duracao) {
   raiz.innerHTML =
     `<div class="fa-corpo"><div class="fa-luzes">${luzes}</div><div class="fa-col">
        <div class="fa-leit">${leit}</div>
-       <div class="fa-trechos"><div>${IC.pessoa} ${f.trechoBusca[0]}<small>${f.trechoBusca[1]}</small></div><div>${IC.bandeira} ${f.trechoViagem}<small>viagem até o destino</small></div></div>
        <div class="fa-det">${f.det}</div>
        ${f.parada ? `<div class="fa-par">${IC.parada} ${f.parada}</div>` : ""}
      </div></div>
